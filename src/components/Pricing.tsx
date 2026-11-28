@@ -64,9 +64,6 @@ export const Pricing: React.FC = () => {
                   <div className={`mb-6 sm:mb-8 p-3 sm:p-4 rounded-xl border ${
                     isPopular ? 'bg-card border-border' : 'bg-muted/60 border-border'
                   }`}>
-                    <div className="text-xs font-semibold text-destructive line-through">
-                      {pkg.originalPrice}
-                    </div>
                     <div className="flex flex-wrap items-baseline gap-1 mt-0.5">
                       <span className="text-2xl sm:text-4xl font-black text-card-foreground font-sans tracking-tight">
                         {pkg.price}

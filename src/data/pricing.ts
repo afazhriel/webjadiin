@@ -3,7 +3,6 @@ export interface PricingPackage {
   name: string;
   tagline: string;
   price: string;
-  originalPrice: string;
   isPopular?: boolean;
   features: string[];
   ctaText: string;
@@ -16,8 +15,7 @@ export const PRICING_PACKAGES: PricingPackage[] = [
     id: "starter",
     name: "STARTER",
     tagline: "Untuk UMKM dan bisnis yang baru mulai membangun presence online",
-    price: "Rp 1.999.000",
-    originalPrice: "Rp 3.500.000",
+    price: "Rp 3.500.000",
     features: [
       "1 Halaman Landing Page",
       "Tampil Rapi di HP dan Desktop",
@@ -30,14 +28,13 @@ export const PRICING_PACKAGES: PricingPackage[] = [
     ],
     ctaText: "Diskusikan Paket Starter",
     supportInfo: "Dukungan lewat Email dan WhatsApp",
-    whatsappMessage: "Halo Hafi Digital, saya tertarik dengan paket STARTER (Rp 1.999.000). Mohon informasi selengkapnya."
+    whatsappMessage: "Halo Hafi Digital, saya tertarik dengan paket STARTER (Rp 3.500.000). Mohon informasi selengkapnya."
   },
   {
     id: "professional",
     name: "PROFESSIONAL",
     tagline: "Untuk bisnis yang sudah berjalan dan butuh website yang lebih lengkap",
-    price: "Rp 3.999.000",
-    originalPrice: "Rp 6.500.000",
+    price: "Rp 6.500.000",
     isPopular: true,
     features: [
       "Hingga 7 Halaman Custom",
@@ -53,14 +50,13 @@ export const PRICING_PACKAGES: PricingPackage[] = [
     ],
     ctaText: "Diskusikan Paket Professional",
     supportInfo: "Pendampingan lewat WhatsApp dengan prioritas",
-    whatsappMessage: "Halo Hafi Digital, saya tertarik dengan paket PROFESSIONAL (Rp 3.999.000). Saya ingin berkonsultasi mengenai paket ini."
+    whatsappMessage: "Halo Hafi Digital, saya tertarik dengan paket PROFESSIONAL (Rp 6.500.000). Saya ingin berkonsultasi mengenai paket ini."
   },
   {
     id: "business",
     name: "BUSINESS",
     tagline: "Untuk toko online atau sistem web custom dengan kebutuhan lebih besar",
-    price: "Rp 7.999.000",
-    originalPrice: "Rp 12.500.000",
+    price: "Rp 12.500.000",
     features: [
       "Toko Online atau Fitur Custom",
       "Katalog Produk & Pembayaran Otomatis",
@@ -75,6 +71,6 @@ export const PRICING_PACKAGES: PricingPackage[] = [
     ],
     ctaText: "Diskusikan Paket Business",
     supportInfo: "Pendampingan khusus dan tim teknis",
-    whatsappMessage: "Halo Hafi Digital, saya sangat tertarik dengan paket BUSINESS (Rp 7.999.000). Mohon bantu jadwalkan diskusi teknis."
+    whatsappMessage: "Halo Hafi Digital, saya sangat tertarik dengan paket BUSINESS (Rp 12.500.000). Mohon bantu jadwalkan diskusi teknis."
   }
 ];

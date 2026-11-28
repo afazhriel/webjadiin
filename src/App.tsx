@@ -9,7 +9,6 @@ import { Services } from '@/components/Services';
 import { Pricing } from '@/components/Pricing';
 import { Comparison } from '@/components/Comparison';
 import { Benefits } from '@/components/Benefits';
-import { Promotion } from '@/components/Promotion';
 import { HowItWorks } from '@/components/HowItWorks';
 import { Portfolio } from '@/components/Portfolio';
 import { InfiniteGallerySection } from '@/components/InfiniteGallerySection';
@@ -71,19 +70,16 @@ export default function App() {
       {/* 11. COMPARISON SECTION */}
       <Comparison />
 
-      {/* 12. PROMOTION SECTION */}
-      <Promotion />
-
-      {/* 13. FAQ SECTION — last objections before the ask. */}
+      {/* 12. FAQ SECTION — last objections before the ask. */}
       <FAQ />
 
-      {/* 14. CONTACT FORM SECTION */}
+      {/* 13. CONTACT FORM SECTION */}
       <ContactForm />
 
-      {/* 15. FINAL CTA SECTION */}
+      {/* 14. FINAL CTA SECTION */}
       <FinalCTA />
 
-      {/* 16. FOOTER */}
+      {/* 15. FOOTER */}
       <Footer />
 
     </div>

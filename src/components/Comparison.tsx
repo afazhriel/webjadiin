@@ -132,9 +132,9 @@ export const Comparison: React.FC = () => {
         {/* Mobile Stacked Cards Comparison Fallback */}
         <div className="block md:hidden space-y-5 sm:space-y-6">
           {[
-            { name: "STARTER", price: "Rp 1.999.000", features: comparisonMatrix.filter(m => m.starter !== false).map(m => `${m.feature}: ${typeof m.starter === 'string' ? m.starter : 'Termasuk'}`) },
-            { name: "PROFESSIONAL (Populer)", price: "Rp 3.999.000", popular: true, features: comparisonMatrix.filter(m => m.professional !== false).map(m => `${m.feature}: ${typeof m.professional === 'string' ? m.professional : 'Termasuk'}`) },
-            { name: "BUSINESS", price: "Rp 7.999.000", features: comparisonMatrix.filter(m => m.business !== false).map(m => `${m.feature}: ${typeof m.business === 'string' ? m.business : 'Termasuk'}`) }
+            { name: "STARTER", price: "Rp 3.500.000", features: comparisonMatrix.filter(m => m.starter !== false).map(m => `${m.feature}: ${typeof m.starter === 'string' ? m.starter : 'Termasuk'}`) },
+            { name: "PROFESSIONAL (Populer)", price: "Rp 6.500.000", popular: true, features: comparisonMatrix.filter(m => m.professional !== false).map(m => `${m.feature}: ${typeof m.professional === 'string' ? m.professional : 'Termasuk'}`) },
+            { name: "BUSINESS", price: "Rp 12.500.000", features: comparisonMatrix.filter(m => m.business !== false).map(m => `${m.feature}: ${typeof m.business === 'string' ? m.business : 'Termasuk'}`) }
           ].map((card, i) => (
             <div key={i} className={`p-5 sm:p-6 rounded-xl max-w-full card-surface transition-all duration-300 ${card.popular ? 'bg-secondary border-2 border-primary' : 'bg-card border border-border hover:border-ring hover:-translate-y-1'}`}>
               <h3 className="text-lg font-bold text-card-foreground font-sans">{card.name}</h3>

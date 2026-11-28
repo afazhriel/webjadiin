@@ -38,10 +38,6 @@ export const BRAND_CONFIG = {
   }
 };
 
-// Fixed promo deadline (stored in config so it doesn't reset on refresh)
-// Set to 7 days from fixed reference date or end of month 2026
-export const PROMO_DEADLINE = new Date(2026, 9, 31, 23, 59, 59).getTime();
-
 export function getWhatsAppLink(message: string): string {
   const encoded = encodeURIComponent(message);
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
