@@ -52,10 +52,10 @@ export const SERVICES: ServiceItem[] = [
     title: "Toko Online yang Memudahkan Pelanggan Membeli",
     badge: "Untuk Berjualan",
     icon: "ShoppingBag",
-    description: "Toko online dengan katalog produk, keranjang belanja, dan pembayaran otomatis, sehingga pelanggan bisa melihat produk dan menyelesaikan pembelian tanpa bertanya banyak.",
+    description: "Toko online dengan katalog produk, keranjang belanja, dan pembayaran via QRIS, sehingga pelanggan bisa melihat produk dan menyelesaikan pembelian tanpa bertanya banyak.",
     features: [
       "Katalog Produk Tanpa Batas Item",
-      "Pembayaran Otomatis (Midtrans / Xendit)",
+      "Pembayaran via QRIS + Konfirmasi Manual",
       "Perhitungan Ongkir Otomatis",
       "Dashboard Pesanan & Stok",
       "Laporan Penjualan"

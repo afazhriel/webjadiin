@@ -59,7 +59,7 @@ export const PRICING_PACKAGES: PricingPackage[] = [
     price: "Rp 12.500.000",
     features: [
       "Toko Online atau Fitur Custom",
-      "Katalog Produk & Pembayaran Otomatis",
+      "Katalog Produk & Pembayaran via QRIS",
       "Perhitungan Ongkir Otomatis",
       "Siap Multi-Mata Uang & Multi-Bahasa",
       "Hosting dengan Spesifikasi Lebih Tinggi",

@@ -20,7 +20,7 @@ export const Comparison: React.FC = () => {
     { feature: "Penulisan teks halaman", starter: false, professional: true, business: true },
     { feature: "SEO dasar", starter: false, professional: true, business: true },
     { feature: "Katalog produk dan keranjang", starter: false, professional: false, business: true },
-    { feature: "Pembayaran online", starter: false, professional: false, business: true },
+    { feature: "Pembayaran via QRIS", starter: false, professional: false, business: true },
     { feature: "Hitung ongkir otomatis", starter: false, professional: false, business: true },
     { feature: "Perkiraan waktu pengerjaan", starter: "3 - 5 Hari", professional: "5 - 7 Hari", business: "10 - 14 Hari" },
     { feature: "Perawatan setelah selesai", starter: "1 Bulan", professional: "3 Bulan", business: "6 Bulan" }

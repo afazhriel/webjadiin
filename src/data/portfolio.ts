@@ -20,9 +20,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: "project-2",
     title: "Aura Luxe Skincare",
     category: "E-Commerce",
-    description: "Untuk brand skincare yang ingin berjualan langsung: katalog produk, pembayaran otomatis, dan sistem poin untuk member.",
+    description: "Untuk brand skincare yang ingin berjualan langsung: katalog produk, pembayaran via QRIS, dan sistem poin untuk member.",
     image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80",
-    tags: ["E-Commerce", "Beauty", "Payment Gateway"]
+    tags: ["E-Commerce", "Beauty", "Pembayaran QRIS"]
   },
   {
     id: "project-3",
